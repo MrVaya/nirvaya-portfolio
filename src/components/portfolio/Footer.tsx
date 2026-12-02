@@ -24,7 +24,7 @@ export default function Footer() {
           <span className="brand-mark">NL</span>
           <span className="brand-copy">
             <strong>Nirvaya Ligal</strong>
-            <small>QA Engineer · Software Tester</small>
+            <small>Quality Assurance  · Software Tester</small>
           </span>
         </a>
 

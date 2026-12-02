@@ -243,7 +243,7 @@ export default function Hero() {
           </motion.h1>
 
           <motion.div className="hero-subtitle" {...fadeInUp(0.25)}>
-            QA Engineer · Software Tester
+            Quality Assurance  · Software Tester
           </motion.div>
 
           <motion.div className="hero-skills-headline" {...fadeInUp(0.3)}>
@@ -431,13 +431,12 @@ export default function Hero() {
                 return (
                   <div
                     key={spec.name}
-                    className={`terminal-row ${
-                      isPassed
-                        ? "terminal-row-success"
-                        : isCurrent
-                          ? "terminal-row-running"
-                          : "terminal-row-pending"
-                    }`}
+                    className={`terminal-row ${isPassed
+                      ? "terminal-row-success"
+                      : isCurrent
+                        ? "terminal-row-running"
+                        : "terminal-row-pending"
+                      }`}
                   >
                     <span style={{ display: "flex", alignItems: "center", gap: "6px", minWidth: 0, overflow: "hidden", textOverflow: "ellipsis" }}>
                       {isPassed ? (

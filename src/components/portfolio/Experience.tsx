@@ -156,7 +156,7 @@ export default function Experience() {
         <div className="timeline-track-spine" aria-hidden="true" />
 
         <div className="timeline-items-flow">
-          {/* 1. PRIMARY FOCUS: QA ENGINEER / SOFTWARE TESTER */}
+          {/* 1. PRIMARY FOCUS: Quality Assurance  / SOFTWARE TESTER */}
           <div className="timeline-item-entry">
             <div className="timeline-node-anchor timeline-node-qa" aria-hidden="true">
               <ShieldCheck size={22} />
@@ -181,7 +181,7 @@ export default function Experience() {
                         <span>QA</span>
                       </div>
                       <div>
-                        <h3 style={{ margin: 0, fontSize: "1.45rem", color: "#ffffff" }}>QA Engineer / Software Tester</h3>
+                        <h3 style={{ margin: 0, fontSize: "1.45rem", color: "#ffffff" }}>Quality Assurance  / Software Tester</h3>
                         <p className="timeline-role-meta-text" style={{ margin: "4px 0 0" }}>
                           <strong className="timeline-company-name">TechStaffing Hub &amp; Skybase</strong>
                           <span className="timeline-meta-dot">·</span>

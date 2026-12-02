@@ -1,7 +1,7 @@
 # Portfolio Redesign Blueprint: QA Engineer & Finance Specialist
 
 > **Prepared for:** Nirvaya Ligal  
-> **Roles:** QA Engineer / Software Tester · Admin & Finance Officer  
+> **Roles:** Quality Assurance tester / Software Tester · Admin & Finance Officer  
 > **Status:** Actionable Blueprint & Roadmap  
 > **Design Philosophy:** Grounded, high-trust, authentic, and modern Swiss-tech aesthetic. Zero "AI-generated" tropes.
 
