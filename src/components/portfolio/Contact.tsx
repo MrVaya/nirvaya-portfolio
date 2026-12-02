@@ -2,16 +2,12 @@
 
 import { useState } from "react";
 import {
-  AlertCircle,
   ArrowRight,
   Check,
   Copy,
   ExternalLink,
-  Loader2,
   Mail,
   MapPin,
-  Send,
-  Sparkles,
 } from "lucide-react";
 
 function LinkedInIcon({ size = 18 }: { size?: number }) {
@@ -30,23 +26,8 @@ function GitHubIcon({ size = 18 }: { size?: number }) {
   );
 }
 
-const quickTemplates = [
-  { label: "QA Testing Inquiry", subject: "QA Testing / Test Automation Inquiry" },
-  { label: "Contract / Remote Role", subject: "Remote QA / Software Tester Opportunity" },
-  { label: "Manual QA / Triage", subject: "Functional QA & Defect Reporting" },
-];
-
 export default function Contact() {
   const [copied, setCopied] = useState(false);
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submitted, setSubmitted] = useState(false);
-  const [errorMessage, setErrorMessage] = useState<string | null>(null);
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    subject: "",
-    message: "",
-  });
 
   const handleCopy = () => {
     navigator.clipboard.writeText("nirvaya22@gmail.com");
@@ -54,84 +35,11 @@ export default function Contact() {
     setTimeout(() => setCopied(false), 2400);
   };
 
-  const handleSelectTemplate = (subject: string) => {
-    setFormData((prev) => ({ ...prev, subject }));
-  };
-
-  const getMailtoUrl = () => {
-    const subject = encodeURIComponent(
-      formData.subject || `QA Inquiry from ${formData.name || "Portfolio Visitor"}`
-    );
-    const body = encodeURIComponent(
-      `Hello Nirvaya,\n\nName: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}\n`
-    );
-    return `mailto:nirvaya22@gmail.com?subject=${subject}&body=${body}`;
-  };
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!formData.name || !formData.email || !formData.message) return;
-
-    setIsSubmitting(true);
-    setErrorMessage(null);
-
-    try {
-      // 1. Try submitting through our Next.js API route first (which relays directly to FormSubmit)
-      const res = await fetch("/api/v1/contact", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify(formData),
-      });
-
-      const data = await res.json().catch(() => null);
-
-      if (res.ok && data?.success) {
-        setSubmitted(true);
-        return;
-      }
-
-      // 2. Direct client fallback if API route encountered issues
-      const directRes = await fetch("https://formsubmit.co/ajax/nirvaya22@gmail.com", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          name: formData.name,
-          email: formData.email,
-          _subject: formData.subject || `[QA Inquiry] New message from ${formData.name}`,
-          message: formData.message,
-          _captcha: "false",
-          _template: "table",
-        }),
-      });
-
-      const directData = await directRes.json().catch(() => null);
-
-      if (directRes.ok && (directData?.success === "true" || directData?.success === true)) {
-        setSubmitted(true);
-      } else {
-        throw new Error(data?.error || directData?.message || "Could not deliver email.");
-      }
-    } catch (err: unknown) {
-      console.error("Contact send error:", err);
-      setErrorMessage(
-        "Could not send automatically via the form service. You can send directly using your email client with the button below."
-      );
-    } finally {
-      setIsSubmitting(false);
-    }
-  };
-
   return (
     <section className="content-section section-shell" id="contact">
       <div className="contact-card-shell">
         <div className="contact-layout">
-          {/* Left Column: Direct Info */}
+          {/* Left Column: Intro & Availability */}
           <div className="contact-info-side">
             <div className="eyebrow">
               <span />
@@ -143,8 +51,34 @@ export default function Contact() {
               contribute to product quality while continuing to grow toward SDET and automation engineering.
             </p>
 
-            <div className="contact-direct-links">
-              <div className="contact-link-row" style={{ cursor: "pointer" }} onClick={handleCopy}>
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: "8px",
+                fontSize: "0.78rem",
+                color: "#94a3b8",
+                marginTop: "auto",
+                paddingTop: "12px",
+              }}
+            >
+              <MapPin size={14} style={{ color: "#38bdf8" }} />
+              <span>Based in Pokhara, Nepal · Available for Global Remote Work</span>
+            </div>
+          </div>
+
+          {/* Right Column: Direct Channels */}
+          <div
+            className="contact-form-side"
+            style={{ display: "flex", flexDirection: "column", justifyContent: "center" }}
+          >
+            <div className="contact-direct-links" style={{ marginTop: 0 }}>
+              <button
+                type="button"
+                className="contact-link-row"
+                style={{ cursor: "pointer", width: "100%", textAlign: "left" }}
+                onClick={handleCopy}
+              >
                 <div className="contact-link-left">
                   <Mail size={18} />
                   <span>nirvaya22@gmail.com</span>
@@ -164,7 +98,18 @@ export default function Contact() {
                 ) : (
                   <Copy size={15} style={{ color: "#64748b" }} />
                 )}
-              </div>
+              </button>
+
+              <a
+                className="contact-link-row"
+                href="mailto:nirvaya22@gmail.com"
+              >
+                <div className="contact-link-left">
+                  <ExternalLink size={18} />
+                  <span>Open in Email App</span>
+                </div>
+                <ArrowRight size={15} style={{ color: "#64748b" }} />
+              </a>
 
               <a
                 className="contact-link-row"
@@ -191,239 +136,7 @@ export default function Contact() {
                 </div>
                 <ArrowRight size={15} style={{ color: "#64748b" }} />
               </a>
-
-              <div
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  gap: "8px",
-                  fontSize: "0.78rem",
-                  color: "#94a3b8",
-                  marginTop: "16px",
-                  paddingLeft: "4px",
-                }}
-              >
-                <MapPin size={14} style={{ color: "#38bdf8" }} />
-                <span>Based in Pokhara, Nepal · Available for Global Remote Work</span>
-              </div>
             </div>
-          </div>
-
-          {/* Right Column: Contact Form */}
-          <div className="contact-form-side">
-            {submitted ? (
-              <div
-                style={{
-                  display: "flex",
-                  flexDirection: "column",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  height: "100%",
-                  textAlign: "center",
-                  padding: "40px 20px",
-                }}
-              >
-                <div
-                  style={{
-                    display: "grid",
-                    width: "60px",
-                    height: "60px",
-                    placeItems: "center",
-                    borderRadius: "50%",
-                    background: "rgba(16, 185, 129, 0.15)",
-                    border: "1px solid rgba(16, 185, 129, 0.35)",
-                    color: "#34d399",
-                    marginBottom: "20px",
-                    boxShadow: "0 0 24px rgba(16, 185, 129, 0.2)",
-                  }}
-                >
-                  <Check size={32} />
-                </div>
-                <h3 style={{ color: "#ffffff", fontSize: "1.45rem", margin: "0 0 10px" }}>
-                  Message Sent Successfully!
-                </h3>
-                <p
-                  style={{
-                    color: "#94a3b8",
-                    fontSize: "0.92rem",
-                    maxWidth: "360px",
-                    margin: "0 0 24px",
-                    lineHeight: 1.6,
-                  }}
-                >
-                  Thank you, <strong style={{ color: "#ffffff" }}>{formData.name}</strong>. Your note
-                  has been sent directly to <span style={{ color: "#38bdf8" }}>nirvaya22@gmail.com</span>.
-                  I will get back to you within 1 business day.
-                </p>
-                <div style={{ display: "flex", gap: "10px", flexWrap: "wrap", justifyContent: "center" }}>
-                  <button
-                    className="btn btn-secondary"
-                    type="button"
-                    onClick={() => {
-                      setSubmitted(false);
-                      setFormData({ name: "", email: "", subject: "", message: "" });
-                    }}
-                  >
-                    Send Another Note
-                  </button>
-                  <a
-                    className="btn btn-secondary"
-                    href={getMailtoUrl()}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <ExternalLink size={14} /> Open in Email App
-                  </a>
-                </div>
-              </div>
-            ) : (
-              <form className="contact-form" onSubmit={handleSubmit}>
-                {/* Quick Topic Chips */}
-                <div style={{ marginBottom: "16px" }}>
-                  <span
-                    style={{
-                      fontSize: "0.72rem",
-                      color: "#94a3b8",
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "5px",
-                      marginBottom: "8px",
-                    }}
-                  >
-                    <Sparkles size={12} style={{ color: "#38bdf8" }} /> Quick Topic:
-                  </span>
-                  <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
-                    {quickTemplates.map((t) => (
-                      <button
-                        type="button"
-                        key={t.label}
-                        className="meta-chip"
-                        style={{
-                          cursor: "pointer",
-                          borderColor: formData.subject === t.subject ? "#38bdf8" : undefined,
-                          color: formData.subject === t.subject ? "#38bdf8" : undefined,
-                          background:
-                            formData.subject === t.subject ? "rgba(56, 189, 248, 0.1)" : undefined,
-                        }}
-                        onClick={() => handleSelectTemplate(t.subject)}
-                      >
-                        {t.label}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-
-                {errorMessage && (
-                  <div
-                    style={{
-                      padding: "12px 14px",
-                      borderRadius: "8px",
-                      background: "rgba(239, 68, 68, 0.1)",
-                      border: "1px solid rgba(239, 68, 68, 0.3)",
-                      fontSize: "0.82rem",
-                      color: "#fca5a5",
-                      display: "flex",
-                      flexDirection: "column",
-                      gap: "8px",
-                      marginBottom: "12px",
-                    }}
-                  >
-                    <div style={{ display: "flex", alignItems: "flex-start", gap: "8px" }}>
-                      <AlertCircle size={16} style={{ color: "#ef4444", flexShrink: 0, marginTop: "2px" }} />
-                      <span>{errorMessage}</span>
-                    </div>
-                    <a
-                      href={getMailtoUrl()}
-                      className="btn btn-secondary"
-                      style={{
-                        alignSelf: "flex-start",
-                        fontSize: "0.76rem",
-                        padding: "6px 12px",
-                        height: "auto",
-                      }}
-                    >
-                      <Mail size={13} /> Send via Email Client
-                    </a>
-                  </div>
-                )}
-
-                <div className="form-field">
-                  <label htmlFor="form-name">Your Name</label>
-                  <input
-                    id="form-name"
-                    type="text"
-                    required
-                    placeholder="e.g. Sarah Jenkins"
-                    value={formData.name}
-                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  />
-                </div>
-
-                <div className="form-field">
-                  <label htmlFor="form-email">Your Email</label>
-                  <input
-                    id="form-email"
-                    type="email"
-                    required
-                    placeholder="sarah@company.com"
-                    value={formData.email}
-                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  />
-                </div>
-
-                <div className="form-field">
-                  <label htmlFor="form-subject">Subject / Project Scope</label>
-                  <input
-                    id="form-subject"
-                    type="text"
-                    placeholder="e.g. Automated QA testing for web app"
-                    value={formData.subject}
-                    onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                  />
-                </div>
-
-                <div className="form-field">
-                  <label htmlFor="form-message">Message</label>
-                  <textarea
-                    id="form-message"
-                    rows={4}
-                    required
-                    placeholder="Tell me about your product, testing timeline, or QA needs..."
-                    value={formData.message}
-                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                  />
-                </div>
-
-                <div style={{ display: "flex", flexDirection: "column", gap: "8px", marginTop: "8px" }}>
-                  <button
-                    className="btn btn-primary"
-                    type="submit"
-                    disabled={isSubmitting}
-                    style={{ width: "100%", height: "44px", justifyContent: "center" }}
-                  >
-                    {isSubmitting ? (
-                      <>
-                        <Loader2 size={16} className="animate-spin" /> Sending Message...
-                      </>
-                    ) : (
-                      <>
-                        <Send size={15} /> Send Message
-                      </>
-                    )}
-                  </button>
-
-                  <div style={{ textAlign: "center", fontSize: "0.75rem", color: "#64748b", marginTop: "4px" }}>
-                    Or email directly:{" "}
-                    <a
-                      href={getMailtoUrl()}
-                      style={{ color: "#38bdf8", textDecoration: "underline" }}
-                    >
-                      nirvaya22@gmail.com
-                    </a>
-                  </div>
-                </div>
-              </form>
-            )}
           </div>
         </div>
       </div>
