@@ -75,7 +75,7 @@ export default function Navbar() {
           <span className="brand-mark">NL</span>
           <span className="brand-copy">
             <strong>Nirvaya Ligal</strong>
-            <small>Quality Assurance tester · Software Tester</small>
+            <small>Quality Assurance Engineer</small>
           </span>
         </a>
 
@@ -99,7 +99,7 @@ export default function Navbar() {
             className="btn btn-secondary desktop-resume-btn"
             style={{ height: "38px", fontSize: "0.78rem", padding: "0 14px" }}
             href="/resume.pdf"
-            download
+            download="Nirvaya_Ligal_QA_Resume.pdf"
           >
             <FileDown size={14} /> Resume
           </a>
@@ -154,7 +154,7 @@ export default function Navbar() {
                   className="btn btn-primary"
                   style={{ width: "100%", justifyContent: "center", height: "44px" }}
                   href="/resume.pdf"
-                  download
+                  download="Nirvaya_Ligal_QA_Resume.pdf"
                   onClick={handleNavClick}
                 >
                   <Download size={16} /> Download Resume

@@ -34,7 +34,7 @@ const qaCompetencies = [
     icon: CheckCircle2,
     accent: "#38bdf8",
     description:
-      "Performed smoke, exploratory, and edge-case testing on Postal Service System, NRCS Blood Bank, and NIMS, catching boundary defects before releases reached production.",
+      "Designed and ran 150+ manual test cases at Skybase, covering functionality, boundary conditions, and usability on responsive web and mobile interfaces.",
   },
   {
     title: "Playwright Automation",
@@ -42,15 +42,15 @@ const qaCompetencies = [
     icon: Terminal,
     accent: "#10b981",
     description:
-      "Wrote and maintained automated regression suites in Playwright with TypeScript using Page Object Model (POM) for core user flows across postal tracking, blood bank inventory, and student portals.",
+      "Automated dispatch, transit, and delivery status transitions with Playwright, TypeScript, and the Page Object Model.",
   },
   {
     title: "REST API Testing",
-    tag: "60+ Endpoints · Postman & Swagger",
+    tag: "40+ Endpoints at TechStaffing Hub",
     icon: Send,
     accent: "#fb923c",
     description:
-      "Tested 60+ RESTful APIs in Postman against Swagger docs, validating status codes, JSON response payloads, and negative 4xx/5xx error handling.",
+      "Built Postman collections from Swagger and OpenAPI specs to validate 40+ endpoints covering benefits, records, and service requests.",
   },
   {
     title: "Oracle SQL, Jenkins & Unix",
@@ -64,28 +64,20 @@ const qaCompetencies = [
 
 const qaDetailedResponsibilities: QABullet[] = [
   {
-    title: "Manual & Exploratory QA:",
-    text: "Ran manual test cases covering smoke testing, boundary values, empty states, and cross-browser execution on Chromium, Firefox, and WebKit.",
+    title: "Swagger and OpenAPI validation",
+    text: "Wrote Postman assertions for HTTP status codes, response schemas, response times, and malformed payloads.",
   },
   {
-    title: "Playwright E2E Automation:",
-    text: "Built modular, maintainable tests in Playwright (TypeScript) using Page Object Model (POM), automating core paths like Postal Service System tracking lookups, donor registrations, and student enrollment.",
+    title: "Postal tracking automation",
+    text: "Used Playwright and TypeScript to verify that dispatch, transit, and delivery status changes appeared correctly in the tracking interface.",
   },
   {
-    title: "REST API Testing (60+ Endpoints):",
-    text: "Tested 60+ endpoints in Postman using environment variables and bearer tokens, cross-referencing Swagger documentation to verify responses and error messages.",
-  },
-  {
-    title: "Oracle SQL Database Verification:",
+    title: "Oracle SQL database verification",
     text: "Validated database records on Postal Service System transactions using Oracle SQL, verifying table updates and ensuring foreign key integrity without orphan records.",
   },
   {
-    title: "Jenkins CI & Unix Workflows:",
+    title: "Jenkins CI and Unix diagnostics",
     text: "Triggered and monitored automated test suites through Jenkins CI pipelines, using Unix shell commands to view logs and verify test run status.",
-  },
-  {
-    title: "Defect Tracking in Jira & ClickUp:",
-    text: "Reported clear, reproducible bug tickets in Jira and ClickUp with exact steps, screenshots, and console/network logs, retesting fixes after deployment.",
   },
 ];
 
@@ -148,7 +140,7 @@ export default function Experience() {
         </div>
         <h2>Work Experience.</h2>
         <p>
-          Quality assurance experience testing a Postal Service System at TechStaffing Hub, and Nepal Red Cross Society Blood Bank and NIMS educational platform at Skybase — supported by an operational background in administration and finance.
+          Enterprise QA and test automation at TechStaffing Hub, with hands-on web and mobile testing at Skybase Innovation.
         </p>
       </div>
 
@@ -171,9 +163,6 @@ export default function Experience() {
                         <span className="live-pulse-dot" />
                         Primary Focus · Quality Assurance &amp; Automation
                       </span>
-                      <span className="discipline-badge" style={{ background: "rgba(56, 189, 248, 0.1)", color: "#38bdf8", borderColor: "rgba(56, 189, 248, 0.25)" }}>
-                        3 Systems Tested
-                      </span>
                     </div>
 
                     <div style={{ display: "flex", alignItems: "center", gap: "12px", marginTop: "4px" }}>
@@ -181,11 +170,11 @@ export default function Experience() {
                         <span>QA</span>
                       </div>
                       <div>
-                        <h3 style={{ margin: 0, fontSize: "1.45rem", color: "#ffffff" }}>Quality Assurance  / Software Tester</h3>
+                        <h3 style={{ margin: 0, fontSize: "1.45rem", color: "#ffffff" }}>Quality Assurance Engineer</h3>
                         <p className="timeline-role-meta-text" style={{ margin: "4px 0 0" }}>
-                          <strong className="timeline-company-name">TechStaffing Hub &amp; Skybase</strong>
+                          <strong className="timeline-company-name">TechStaffing Hub</strong>
                           <span className="timeline-meta-dot">·</span>
-                          <span className="timeline-category-label">Postal Service System, NRCS Blood Bank, NIMS</span>
+                          <span className="timeline-category-label">Remote contract</span>
                         </p>
                       </div>
                     </div>
@@ -194,13 +183,13 @@ export default function Experience() {
                   <div className="timeline-meta-tags">
                     <span className="meta-chip meta-chip-highlight">
                       <Calendar size={13} style={{ display: "inline", marginRight: "6px", verticalAlign: "-2px" }} />
-                      Nov 2025 – Jan 2026 · May 2026 – Present
+                      2024 – Present
                     </span>
                   </div>
                 </div>
 
                 <p className="role-summary-copy">
-                  Tested applications like <strong>Postal Service System</strong> at TechStaffing Hub, and <strong>Nepal Red Cross Society Blood Bank</strong> and <strong>NIMS</strong> at Skybase. Built automated E2E tests with Playwright, tested 60+ APIs in Postman against Swagger docs, verified database records with Oracle SQL, and worked with Jenkins on Unix.
+                  I build automated tests for enterprise APIs and postal tracking workflows, validate transaction data with Oracle SQL, and diagnose failures using Jenkins and Unix logs.
                 </p>
               </div>
 
@@ -257,7 +246,7 @@ export default function Experience() {
                     <span>
                       {showQAResponsibilities
                         ? "Hide Detailed Responsibilities"
-                        : "View What I Did Day-to-Day across Postal Service System, NRCS & NIMS"}
+                        : "View TechStaffing Hub responsibilities"}
                     </span>
                   </span>
                   <span className="expand-toggle-icon">
@@ -307,7 +296,34 @@ export default function Experience() {
             </article>
           </div>
 
-          {/* 2. SECONDARY FOCUS: ADMIN & FINANCE OFFICER */}
+          <div className="timeline-item-entry">
+            <div className="timeline-node-anchor timeline-node-qa" aria-hidden="true">
+              <ShieldCheck size={22} />
+            </div>
+
+            <article className="timeline-card-content timeline-card-qa">
+              <div className="timeline-card-header">
+                <div className="timeline-header-top-row">
+                  <div className="timeline-role-title-group">
+                    <h3>Quality Assurance Intern</h3>
+                    <p className="timeline-role-meta-text">
+                      <strong className="timeline-company-name">Skybase Innovation</strong>
+                      <span className="timeline-meta-dot">·</span>
+                      <span className="timeline-category-label">Pokhara, Nepal</span>
+                    </p>
+                  </div>
+                  <div className="timeline-meta-tags">
+                    <span className="meta-chip meta-chip-highlight">2024</span>
+                  </div>
+                </div>
+                <p className="role-summary-copy">
+                  Designed and ran 150+ manual test cases for responsive web and mobile interfaces. Reported defects in Jira and ClickUp with reproduction steps and evidence, retested fixes, and helped write Playwright regression scripts in JavaScript.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          {/* Admin and finance experience */}
           <div className="timeline-item-entry">
             <div className="timeline-node-anchor timeline-node-finance" aria-hidden="true">
               <FileSpreadsheet size={20} />

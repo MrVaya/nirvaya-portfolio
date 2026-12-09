@@ -62,7 +62,9 @@ const matrixGroups: MatrixGroup[] = [
       { name: "Postman", context: "Building organized collections, environment variables, and test assertions." },
       { name: "REST APIs (60+)", context: "Testing GET, POST, PUT, DELETE methods across 60+ endpoints." },
       { name: "Swagger / OpenAPI", context: "Checking actual API behavior against official endpoint specifications." },
-      { name: "Status Code Validation", context: "Verifying 200, 201, 400, 401, 404, and 503 responses." },
+      { name: "API Assertions", context: "Verifying HTTP status codes, JSON schemas, and response-time targets." },
+      { name: "Newman CLI", context: "Running reusable Postman collections from the command line." },
+      { name: "OAuth 2.0 & Bearer Tokens", context: "Configuring authenticated requests and checking authorization errors." },
       { name: "Negative Testing", context: "Testing bad inputs, missing fields, and expired tokens to make sure errors are handled cleanly." },
     ],
   },
@@ -74,6 +76,7 @@ const matrixGroups: MatrixGroup[] = [
     accent: "#34d399",
     skills: [
       { name: "Oracle SQL", context: "Writing queries to check raw tables and verify that frontend actions save correctly." },
+      { name: "MySQL", context: "Querying relational data and checking that application transactions persist correctly." },
       { name: "Database Verification", context: "Checking table updates, foreign keys, and making sure there are no orphan records." },
       { name: "Jenkins", context: "Triggering and monitoring automated test runs in CI pipelines." },
       { name: "Unix / Linux", context: "Using command-line tools to navigate servers, inspect test logs, and check processes." },

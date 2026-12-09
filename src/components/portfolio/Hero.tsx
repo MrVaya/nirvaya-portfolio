@@ -12,6 +12,7 @@ import {
   Code2,
   Copy,
   Database,
+  FileDown,
   Layers,
   Loader2,
   Mail,
@@ -116,9 +117,9 @@ const impactMetrics = [
     icon: Server,
   },
   {
-    value: "30+",
-    label: "Playwright E2E Tests",
-    desc: "Page Object Model in TypeScript",
+    value: "UI & API",
+    label: "Test Automation",
+    desc: "Playwright, TypeScript & Postman",
     color: "#10b981",
     icon: Code2,
   },
@@ -243,7 +244,7 @@ export default function Hero() {
           </motion.h1>
 
           <motion.div className="hero-subtitle" {...fadeInUp(0.25)}>
-            Quality Assurance  · Software Tester
+            Quality Assurance Engineer
           </motion.div>
 
           <motion.div className="hero-skills-headline" {...fadeInUp(0.3)}>
@@ -252,19 +253,26 @@ export default function Hero() {
 
           <motion.div className="hero-description" {...fadeInUp(0.35)}>
             <p className="hero-desc-lead">
-              Building reliable software through thoughtful manual testing, Playwright automation, and clear defect reporting.
+              I automate browser and API tests and verify that the data behind each workflow is correct.
             </p>
             <p className="hero-desc-sub">
-              Hands-on testing experience on a <strong>Postal Service</strong> system at TechStaffing Hub, and <strong>Nepal Red Cross Society Blood Bank</strong> and <strong>NIMS</strong> educational platform at Skybase.
+              My QA work at <strong>TechStaffing Hub</strong> includes enterprise API testing and postal tracking. My project work also includes the <strong>Nepal Red Cross Society Blood Bank</strong> and the <strong>NIMS</strong> campus management system.
             </p>
             <p className="hero-desc-tools">
-              Skilled in Playwright (TypeScript &amp; POM), smoke and exploratory testing, 60+ API tests in Postman, Oracle SQL database verification, and Jenkins on Unix.
+              I use Playwright with TypeScript, Postman and Swagger for 60+ REST endpoints, Oracle SQL for data integrity checks, and Jenkins and Unix for test runs and diagnostics.
             </p>
           </motion.div>
 
           <motion.div className="hero-actions" {...fadeInUp(0.4)}>
             <a className="btn btn-primary" href="#projects">
               View Projects <ArrowDown size={16} />
+            </a>
+            <a
+              className="btn btn-secondary"
+              href="/resume.pdf"
+              download="Nirvaya_Ligal_QA_Resume.pdf"
+            >
+              <FileDown size={16} /> Resume
             </a>
             <a className="btn btn-secondary" href="#contact">
               <Mail size={16} /> Contact Me

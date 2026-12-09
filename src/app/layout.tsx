@@ -9,19 +9,21 @@ export const viewport: Viewport = {
 };
 
 const description =
-  "Portfolio of Nirvaya Ligal, a Quality Assurance tester based in Pokhara, Nepal, focused on manual testing, API testing, Playwright automation, TypeScript, Postman, SQL, and software quality assurance.";
+  "Portfolio of Nirvaya Ligal, a QA Engineer in Pokhara, Nepal, focused on Playwright and TypeScript automation, REST API testing, Oracle SQL validation, and systems QA.";
+
+const title = "Nirvaya Ligal | Quality Assurance Engineer";
 
 export const metadata: Metadata = {
-  title: "Nirvaya Ligal | Quality Assurance tester  & Software Tester",
+  title,
   description,
   openGraph: {
-    title: "Nirvaya Ligal | Quality Assurance tester  & Software Tester",
+    title,
     description,
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nirvaya Ligal | Quality Assurance tester & Software Tester",
+    title,
     description,
   },
 };

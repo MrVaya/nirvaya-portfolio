@@ -604,8 +604,7 @@ export default function Projects() {
         </div>
         <h2>Projects.</h2>
         <p>
-          Testing work I did across a Postal Service System, Nepal Red Cross Society Blood Bank, and NIMS educational platform —
-          covering Playwright automation, API testing, Oracle SQL validation, and bug tracking.
+          API regression automation and systems QA for postal tracking, the Nepal Red Cross Society Blood Bank, and the NIMS campus management platform.
         </p>
       </div>
 
@@ -627,7 +626,7 @@ export default function Projects() {
             <div className="case-deliverables-list">
               <div className="case-deliverable">
                 <CheckCircle2 size={16} />
-                <span><strong>Automated E2E Testing:</strong> Built 30+ automated tests in Playwright and TypeScript using the Page Object Model (POM) to automate tracking lookups and delivery status checks.</span>
+                <span><strong>Automated E2E Testing</strong> Used Playwright, TypeScript, and the Page Object Model to verify dispatch, transit, and delivery status changes.</span>
               </div>
               <div className="case-deliverable">
                 <CheckCircle2 size={16} />
@@ -705,7 +704,16 @@ export default function Projects() {
           </div>
         </article>
 
-        {/* 2 Subgrid Cards */}
+        <article className="subcase-card">
+          <div className="case-kicker">
+            <span className="case-type-badge">Swagger / OpenAPI · Postman · Newman</span>
+          </div>
+          <h3>API Automation Suite</h3>
+          <p>
+            Built reusable Postman regression collections for enterprise endpoints. Validated response schemas, HTTP status codes, and response times against Swagger specs, including missing parameters, expired tokens, and role-based access restrictions.
+          </p>
+        </article>
+
         <div className="cases-subgrid">
           {/* Case Study 02: NRCS Blood Bank */}
           <article className="subcase-card">
@@ -733,11 +741,11 @@ export default function Projects() {
             <div style={{ display: "flex", flexDirection: "column", gap: "10px", margin: "16px 0 20px", fontSize: "0.82rem", color: "#cbd5e1" }}>
               <div style={{ display: "flex", alignItems: "flex-start", gap: "8px" }}>
                 <CheckCircle2 size={16} style={{ color: "#34d399", flexShrink: 0, marginTop: "2px" }} />
-                <span><strong style={{ color: "#ffffff" }}>Automated E2E Testing:</strong> Built Playwright tests in TypeScript for donor registration forms, blood inventory searches, and expiry validation.</span>
+                <span><strong style={{ color: "#ffffff" }}>Automated E2E Testing</strong> Used Playwright to verify donor registration eligibility.</span>
               </div>
               <div style={{ display: "flex", alignItems: "flex-start", gap: "8px" }}>
                 <CheckCircle2 size={16} style={{ color: "#34d399", flexShrink: 0, marginTop: "2px" }} />
-                <span><strong style={{ color: "#ffffff" }}>API Testing:</strong> Validated REST API endpoints in Postman against Swagger docs, testing status codes, payload structures, and negative edge cases.</span>
+                <span><strong style={{ color: "#ffffff" }}>API Testing</strong> Used Postman to check that emergency blood availability lookups met a response-time target under 100 ms.</span>
               </div>
             </div>
 
@@ -787,23 +795,23 @@ export default function Projects() {
             </div>
             <h3>NIMS — Educational Platform</h3>
             <p>
-              Tested an educational platform handling student admissions, course enrollments, and student records. Handled automated regression with Playwright alongside manual exploratory testing.
+              Automated regression tests for student enrollment, course selection, and grading in the NIMS campus management system.
             </p>
 
             <div style={{ display: "flex", flexDirection: "column", gap: "10px", margin: "16px 0 20px", fontSize: "0.82rem", color: "#cbd5e1" }}>
               <div style={{ display: "flex", alignItems: "flex-start", gap: "8px" }}>
                 <CheckCircle2 size={16} style={{ color: "#34d399", flexShrink: 0, marginTop: "2px" }} />
-                <span><strong style={{ color: "#ffffff" }}>Automated E2E Testing:</strong> Wrote automated tests in Playwright (TypeScript) using Page Object Model for student registration, course sign-up, and fee checkout.</span>
+                <span><strong style={{ color: "#ffffff" }}>Automated E2E Testing</strong> Used Playwright and JavaScript to verify create, read, update, and delete workflows across student records.</span>
               </div>
               <div style={{ display: "flex", alignItems: "flex-start", gap: "8px" }}>
                 <CheckCircle2 size={16} style={{ color: "#34d399", flexShrink: 0, marginTop: "2px" }} />
-                <span><strong style={{ color: "#ffffff" }}>Manual QA &amp; Bug Tracking:</strong> Ran smoke, exploratory, and edge-case testing across web flows, logging clear reproducible tickets in Jira and ClickUp.</span>
+                <span><strong style={{ color: "#ffffff" }}>Boundary Testing</strong> Identified 20+ defects involving boundary inputs before release.</span>
               </div>
             </div>
 
             <div className="case-tags" style={{ marginTop: "auto", paddingTop: "14px" }}>
               <span className="badge-chip">Playwright</span>
-              <span className="badge-chip">TypeScript</span>
+              <span className="badge-chip">JavaScript</span>
               <span className="badge-chip">Manual Testing</span>
               <span className="badge-chip">Smoke Testing</span>
               <span className="badge-chip">Exploratory Testing</span>
