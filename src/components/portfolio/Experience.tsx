@@ -34,7 +34,7 @@ const qaCompetencies = [
     icon: CheckCircle2,
     accent: "#38bdf8",
     description:
-      "Performed smoke, exploratory, and edge-case testing on USPS, NRCS Blood Bank, and NIMS, catching boundary defects before releases reached production.",
+      "Performed smoke, exploratory, and edge-case testing on Postal Service System, NRCS Blood Bank, and NIMS, catching boundary defects before releases reached production.",
   },
   {
     title: "Playwright Automation",
@@ -58,7 +58,7 @@ const qaCompetencies = [
     icon: Database,
     accent: "#a855f7",
     description:
-      "Wrote Oracle SQL queries to check database records on USPS transactions, ran test jobs in Jenkins, and used Unix shell commands to inspect server logs.",
+      "Wrote Oracle SQL queries to check database records on Postal Service System transactions, ran test jobs in Jenkins, and used Unix shell commands to inspect server logs.",
   },
 ];
 
@@ -69,7 +69,7 @@ const qaDetailedResponsibilities: QABullet[] = [
   },
   {
     title: "Playwright E2E Automation:",
-    text: "Built modular, maintainable tests in Playwright (TypeScript) using Page Object Model (POM), automating core paths like USPS tracking lookups, donor registrations, and student enrollment.",
+    text: "Built modular, maintainable tests in Playwright (TypeScript) using Page Object Model (POM), automating core paths like Postal Service System tracking lookups, donor registrations, and student enrollment.",
   },
   {
     title: "REST API Testing (60+ Endpoints):",
@@ -77,7 +77,7 @@ const qaDetailedResponsibilities: QABullet[] = [
   },
   {
     title: "Oracle SQL Database Verification:",
-    text: "Validated database records on USPS transactions using Oracle SQL, verifying table updates and ensuring foreign key integrity without orphan records.",
+    text: "Validated database records on Postal Service System transactions using Oracle SQL, verifying table updates and ensuring foreign key integrity without orphan records.",
   },
   {
     title: "Jenkins CI & Unix Workflows:",
@@ -148,7 +148,7 @@ export default function Experience() {
         </div>
         <h2>Work Experience.</h2>
         <p>
-          Quality assurance experience testing USPS at TechStaffing Hub, and Nepal Red Cross Society Blood Bank and NIMS educational platform at Skybase — supported by an operational background in administration and finance.
+          Quality assurance experience testing a Postal Service System at TechStaffing Hub, and Nepal Red Cross Society Blood Bank and NIMS educational platform at Skybase — supported by an operational background in administration and finance.
         </p>
       </div>
 
@@ -185,7 +185,7 @@ export default function Experience() {
                         <p className="timeline-role-meta-text" style={{ margin: "4px 0 0" }}>
                           <strong className="timeline-company-name">TechStaffing Hub &amp; Skybase</strong>
                           <span className="timeline-meta-dot">·</span>
-                          <span className="timeline-category-label">USPS, NRCS Blood Bank, NIMS</span>
+                          <span className="timeline-category-label">Postal Service System, NRCS Blood Bank, NIMS</span>
                         </p>
                       </div>
                     </div>
@@ -200,7 +200,7 @@ export default function Experience() {
                 </div>
 
                 <p className="role-summary-copy">
-                  Tested applications like <strong>USPS</strong> at TechStaffing Hub, and <strong>Nepal Red Cross Society Blood Bank</strong> and <strong>NIMS</strong> at Skybase. Built automated E2E tests with Playwright, tested 60+ APIs in Postman against Swagger docs, verified database records with Oracle SQL, and worked with Jenkins on Unix.
+                  Tested applications like <strong>Postal Service System</strong> at TechStaffing Hub, and <strong>Nepal Red Cross Society Blood Bank</strong> and <strong>NIMS</strong> at Skybase. Built automated E2E tests with Playwright, tested 60+ APIs in Postman against Swagger docs, verified database records with Oracle SQL, and worked with Jenkins on Unix.
                 </p>
               </div>
 
@@ -257,7 +257,7 @@ export default function Experience() {
                     <span>
                       {showQAResponsibilities
                         ? "Hide Detailed Responsibilities"
-                        : "View What I Did Day-to-Day across USPS, NRCS & NIMS"}
+                        : "View What I Did Day-to-Day across Postal Service System, NRCS & NIMS"}
                     </span>
                   </span>
                   <span className="expand-toggle-icon">

@@ -32,7 +32,7 @@ const matrixGroups: MatrixGroup[] = [
     copy: "Finding issues through hands-on testing before releases reach production.",
     accent: "#38bdf8",
     skills: [
-      { name: "Manual Testing", context: "Testing business flows and user journeys against requirements across USPS, NRCS, and NIMS." },
+      { name: "Manual Testing", context: "Testing business flows and user journeys against requirements across Postal Service, NRCS, and NIMS." },
       { name: "Smoke Testing", context: "Quick critical-path checks after builds to verify system stability." },
       { name: "Exploratory Testing", context: "Hands-on, unscripted testing to uncover unexpected defects and usability problems." },
       { name: "Edge-Case Identification", context: "Testing boundary conditions, empty states, special inputs, and time boundaries." },
@@ -191,7 +191,7 @@ export default function Skills() {
         style={{
           gridTemplateColumns:
             activeCategory === "all"
-              ? "repeat(auto-fit, minmax(280px, 1fr))"
+              ? "repeat(auto-fit, minmax(min(280px, 100%), 1fr))"
               : "1fr",
         }}
       >

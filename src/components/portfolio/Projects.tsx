@@ -604,13 +604,13 @@ export default function Projects() {
         </div>
         <h2>Projects.</h2>
         <p>
-          Testing work I did across USPS, Nepal Red Cross Society Blood Bank, and NIMS educational platform —
+          Testing work I did across a Postal Service System, Nepal Red Cross Society Blood Bank, and NIMS educational platform —
           covering Playwright automation, API testing, Oracle SQL validation, and bug tracking.
         </p>
       </div>
 
       <div className="cases-grid">
-        {/* Case Study 01: USPS */}
+        {/* Case Study 01: Postal Service System */}
         <article className="case-card case-featured">
           <div className="case-content">
             <div className="case-kicker">
@@ -619,9 +619,9 @@ export default function Projects() {
                 <Lock size={12} style={{ color: "#94a3b8" }} /> TechStaffing Hub · Private Repo
               </span>
             </div>
-            <h3>USPS — Postal Service System Testing</h3>
+            <h3>Postal Service System </h3>
             <p>
-              Tested mail tracking and lookup flows on the USPS web platform. Built automated Playwright tests, validated backend data directly in Oracle SQL, ran test jobs in Jenkins, and used Unix commands to inspect server logs.
+              Tested mail tracking and lookup flows on the Postal Service System web platform. Built automated Playwright tests, validated backend data directly in Oracle SQL, ran test jobs in Jenkins, and used Unix commands to inspect server logs.
             </p>
 
             <div className="case-deliverables-list">
@@ -670,7 +670,7 @@ export default function Projects() {
                 <br />
                 <p>
                   <span className="code-func">test.describe</span>(
-                  <span className="code-string">&apos;USPS Mail Tracking Workflow&apos;</span>, () =&gt; &#123;
+                  <span className="code-string">&apos;Postal Service Mail Tracking Workflow&apos;</span>, () =&gt; &#123;
                 </p>
                 <p style={{ paddingLeft: "16px" }}>
                   <span className="code-func">test</span>(
@@ -816,15 +816,7 @@ export default function Projects() {
 
         {/* Interactive Defect Report Card — NRCS Blood Bank */}
         {showBugTicket && (
-          <div
-            style={{
-              padding: "24px",
-              borderRadius: "14px",
-              background: "#090d14",
-              border: "1px solid rgba(251, 191, 36, 0.3)",
-              boxShadow: "0 12px 32px rgba(0, 0, 0, 0.45)",
-            }}
-          >
+          <div className="bug-report-card">
             <div
               style={{
                 display: "flex",
@@ -837,7 +829,7 @@ export default function Projects() {
                 marginBottom: "16px",
               }}
             >
-              <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+              <div style={{ display: "flex", alignItems: "flex-start", gap: "10px", flexWrap: "wrap", minWidth: 0 }}>
                 <span
                   style={{
                     background: "rgba(239, 68, 68, 0.15)",
@@ -848,6 +840,7 @@ export default function Projects() {
                     fontSize: "0.72rem",
                     fontFamily: "var(--font-mono)",
                     fontWeight: 700,
+                    flexShrink: 0,
                   }}
                 >
                   BUG-207
@@ -857,7 +850,7 @@ export default function Projects() {
                 </span>
               </div>
 
-              <div style={{ display: "flex", gap: "8px", alignItems: "center" }}>
+              <div style={{ display: "flex", gap: "8px", alignItems: "center", flexWrap: "wrap" }}>
                 <span className="badge-chip" style={{ color: "#ef4444", borderColor: "rgba(239, 68, 68, 0.3)" }}>
                   Priority: Critical (P0)
                 </span>
@@ -870,7 +863,7 @@ export default function Projects() {
             <div
               style={{
                 display: "grid",
-                gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+                gridTemplateColumns: "repeat(auto-fit, minmax(min(220px, 100%), 1fr))",
                 gap: "14px",
                 fontSize: "0.8rem",
                 color: "#cbd5e1",

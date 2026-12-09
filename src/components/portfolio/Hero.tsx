@@ -71,7 +71,7 @@ const testSuites: Record<SuiteId, TestSuite> = {
     runnerTitle: "playwright-runner — bash",
     badgeColor: "#10b981",
     specs: [
-      { name: "e2e/usps-mail-tracking.spec.ts", time: "18ms", status: "PASS" },
+      { name: "e2e/postal-service-tracking.spec.ts", time: "18ms", status: "PASS" },
       { name: "e2e/nrcs-blood-inventory.spec.ts", time: "24ms", status: "PASS" },
       { name: "e2e/nims-enrollment-flow.spec.ts", time: "32ms", status: "PASS" },
     ],
@@ -89,11 +89,11 @@ const testSuites: Record<SuiteId, TestSuite> = {
   },
   sql: {
     tabName: "Oracle SQL DB",
-    command: "sqlplus -s qa_tester@USPS_DB @verify-records.sql",
+    command: "sqlplus -s qa_tester@POSTAL_SERVICE_DB @verify-records.sql",
     runnerTitle: "oracle-sqlplus — sql",
     badgeColor: "#38bdf8",
     specs: [
-      { name: "SELECT count(*) FROM usps_tracking_events", time: "8ms", status: "VALID" },
+      { name: "SELECT count(*) FROM postal_tracking_events", time: "8ms", status: "VALID" },
       { name: "CHECK foreign_keys(parcel_shipments)", time: "14ms", status: "INTEGRITY OK" },
       { name: "ASSERT zero_orphan_delivery_records()", time: "11ms", status: "0 ORPHANS" },
     ],
@@ -104,7 +104,7 @@ const impactMetrics = [
   {
     value: "3",
     label: "Production Systems",
-    desc: "USPS · NRCS Blood Bank · NIMS",
+    desc: "Postal Service · NRCS Blood Bank · NIMS",
     color: "#38bdf8",
     icon: Layers,
   },
@@ -255,7 +255,7 @@ export default function Hero() {
               Building reliable software through thoughtful manual testing, Playwright automation, and clear defect reporting.
             </p>
             <p className="hero-desc-sub">
-              Hands-on testing experience on <strong>USPS</strong> at TechStaffing Hub, and <strong>Nepal Red Cross Society Blood Bank</strong> and <strong>NIMS</strong> educational platform at Skybase.
+              Hands-on testing experience on a <strong>Postal Service</strong> system at TechStaffing Hub, and <strong>Nepal Red Cross Society Blood Bank</strong> and <strong>NIMS</strong> educational platform at Skybase.
             </p>
             <p className="hero-desc-tools">
               Skilled in Playwright (TypeScript &amp; POM), smoke and exploratory testing, 60+ API tests in Postman, Oracle SQL database verification, and Jenkins on Unix.

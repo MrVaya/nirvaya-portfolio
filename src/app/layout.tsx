@@ -1,21 +1,27 @@
 /* eslint-disable @next/next/no-page-custom-font -- External font links are an explicit design requirement. */
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#08090c",
+};
+
 const description =
-  "Portfolio of Nirvaya Ligal, a QA Engineer based in Pokhara, Nepal, focused on manual testing, API testing, Playwright automation, TypeScript, Postman, SQL, and software quality assurance.";
+  "Portfolio of Nirvaya Ligal, a Quality Assurance tester based in Pokhara, Nepal, focused on manual testing, API testing, Playwright automation, TypeScript, Postman, SQL, and software quality assurance.";
 
 export const metadata: Metadata = {
-  title: "Nirvaya Ligal | QA Engineer & Software Tester",
+  title: "Nirvaya Ligal | Quality Assurance tester  & Software Tester",
   description,
   openGraph: {
-    title: "Nirvaya Ligal | QA Engineer & Software Tester",
+    title: "Nirvaya Ligal | Quality Assurance tester  & Software Tester",
     description,
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nirvaya Ligal | QA Engineer & Software Tester",
+    title: "Nirvaya Ligal | Quality Assurance tester & Software Tester",
     description,
   },
 };

@@ -15,8 +15,11 @@ export default function Education() {
       </div>
 
       <div style={{ maxWidth: "700px", marginTop: "32px" }}>
-        <article className="matrix-card" style={{ padding: "30px" }}>
-          <div className="matrix-card-header" style={{ justifyContent: "space-between" }}>
+        <article className="matrix-card">
+          <div
+            className="matrix-card-header"
+            style={{ justifyContent: "space-between", flexWrap: "wrap", gap: "10px" }}
+          >
             <div
               style={{
                 display: "grid",

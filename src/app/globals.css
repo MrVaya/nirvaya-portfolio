@@ -444,6 +444,7 @@ a {
 .hero-copy {
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .hero-availability {
@@ -544,6 +545,7 @@ a {
   display: flex;
   flex-direction: column;
   gap: 18px;
+  min-width: 0;
 }
 
 .portrait-card {
@@ -1355,6 +1357,7 @@ a {
   border: 1px solid var(--border);
   display: flex;
   flex-direction: column;
+  min-width: 0;
   transition: all 0.25s ease;
 }
 
@@ -1439,12 +1442,15 @@ a {
   padding: 40px;
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .case-kicker {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
   margin-bottom: 18px;
 }
 
@@ -1488,7 +1494,7 @@ a {
 
 .case-deliverable {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 8px;
   font-size: 0.82rem;
   color: #cbd5e1;
@@ -1497,6 +1503,7 @@ a {
 .case-deliverable svg {
   color: #10b981;
   flex-shrink: 0;
+  margin-top: 2px;
 }
 
 .case-tags {
@@ -1514,6 +1521,7 @@ a {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  min-width: 0;
 }
 
 .code-window {
@@ -1571,6 +1579,7 @@ a {
   padding: 30px;
   display: flex;
   flex-direction: column;
+  min-width: 0;
   border-radius: 16px;
   background: var(--card);
   border: 1px solid var(--border);
@@ -1673,6 +1682,7 @@ a {
   border-right: 1px solid var(--border);
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .contact-info-side h2 {
@@ -1721,17 +1731,24 @@ a {
   display: flex;
   align-items: center;
   gap: 12px;
+  min-width: 0;
   font-size: 0.88rem;
   font-weight: 500;
 }
 
 .contact-link-left svg {
   color: #38bdf8;
+  flex-shrink: 0;
+}
+
+.contact-link-left span {
+  overflow-wrap: anywhere;
 }
 
 .contact-form-side {
   padding: 50px;
   background: #0b0d12;
+  min-width: 0;
 }
 
 .contact-form {
@@ -2404,6 +2421,7 @@ a {
 .postman-pane {
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .postman-request-pane {
@@ -3836,8 +3854,76 @@ main {
   }
 }
 
+.bug-report-card {
+  padding: 24px;
+  border-radius: 14px;
+  background: #090d14;
+  border: 1px solid rgba(251, 191, 36, 0.3);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
 /* Contact Inputs Mobile Safari Zoom Guard */
 @media (max-width: 768px) {
+  .nav-inner {
+    width: calc(100% - 32px);
+    height: 64px;
+  }
+
+  .mobile-nav-drawer {
+    top: 64px;
+  }
+
+  .brand {
+    min-width: 0;
+    gap: 10px;
+  }
+
+  .brand-copy {
+    min-width: 0;
+  }
+
+  .brand-copy small {
+    font-size: 0.58rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .hero-section {
+    min-height: auto;
+    padding: 96px 0 56px;
+  }
+
+  .hero-eyebrow-chip {
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.4;
+  }
+
+  .case-preview-column {
+    padding: 22px 18px;
+  }
+
+  .subcase-card,
+  .matrix-card {
+    padding: 22px 18px;
+  }
+
+  .case-content h3 {
+    font-size: 1.45rem;
+  }
+
+  .site-footer {
+    padding: 36px 0 28px;
+    margin-top: 40px;
+  }
+
+  .footer-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
   .contact-info-side,
   .contact-form-side {
     padding: 28px 18px;
@@ -3850,5 +3936,121 @@ main {
 
   .contact-card-shell {
     border-radius: 14px;
+  }
+}
+
+@media (max-width: 640px) {
+  .bug-report-card {
+    padding: 16px;
+  }
+
+  .postman-subtabs-bar,
+  .postman-response-subtabs {
+    overflow-x: auto;
+    max-width: 100%;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .postman-subtabs-bar::-webkit-scrollbar,
+  .postman-response-subtabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .postman-subtab {
+    flex-shrink: 0;
+  }
+
+  .postman-scenario-selector {
+    width: 100%;
+  }
+
+  .postman-scenario-btn {
+    flex: 1;
+    text-align: center;
+  }
+
+  .postman-send-btn {
+    width: 100%;
+    justify-content: center;
+    height: 40px;
+  }
+
+  .postman-subtab-content,
+  .postman-response-content {
+    padding: 12px;
+  }
+
+  .postman-pane-state-box {
+    padding: 28px 16px;
+    min-height: 240px;
+  }
+
+  .postman-transmission-steps {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .postman-kv-table th,
+  .postman-kv-table td {
+    padding: 6px 8px;
+    font-size: 0.68rem;
+  }
+
+  .postman-assertion-row {
+    flex-wrap: wrap;
+  }
+
+  .expand-toggle-button {
+    padding: 12px 14px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .expand-toggle-left {
+    flex: 1 1 220px;
+    min-width: 0;
+    flex-wrap: wrap;
+  }
+
+  .meta-chip {
+    max-width: 100%;
+    flex-wrap: wrap;
+    line-height: 1.4;
+  }
+
+  .terminal-header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .terminal-command {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 480px) {
+  .portrait-meta-bar {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 14px;
+  }
+
+  .case-content,
+  .case-preview-column,
+  .subcase-card,
+  .matrix-card {
+    padding: 20px 16px;
+  }
+
+  .contact-info-side,
+  .contact-form-side {
+    padding: 22px 16px;
+  }
+
+  .contact-link-row {
+    padding: 12px 14px;
+    gap: 10px;
   }
 }

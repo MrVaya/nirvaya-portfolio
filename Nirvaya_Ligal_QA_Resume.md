@@ -6,7 +6,7 @@ Pokhara, Nepal | nirvaya22@gmail.com | +977 9846983690
 ---
 
 ## PROFESSIONAL SUMMARY
-Results-oriented Quality Assurance Engineer with deep hands-on expertise spanning RESTful API Automation (Postman/Swagger), End-to-End Test Automation (Playwright/TypeScript), and Manual QA. Proven track record testing enterprise and government-grade platforms through TechStaffing Hub on U.S. Department of Veterans Affairs (VA) and USPS tracking systems, as well as critical healthcare software (NRCS Blood Bank). Expert in Swagger API verification, Oracle SQL database auditing, and Jenkins CI/CD integration to ensure compliant, robust, and zero-defect deployments.
+Results-oriented Quality Assurance Engineer with deep hands-on expertise spanning RESTful API Automation (Postman/Swagger), End-to-End Test Automation (Playwright/TypeScript), and Manual QA. Proven track record testing enterprise and government-grade platforms through TechStaffing Hub on U.S. Department of Veterans Affairs (VA) and Postal Service tracking systems, as well as critical healthcare software (NRCS Blood Bank). Expert in Swagger API verification, Oracle SQL database auditing, and Jenkins CI/CD integration to ensure compliant, robust, and zero-defect deployments.
 
 ---
 
@@ -26,8 +26,8 @@ Results-oriented Quality Assurance Engineer with deep hands-on expertise spannin
 *Remote / Contract* | **2024 – Present**
 * **VA (Veterans Affairs) API Testing & Automation:** Conducted end-to-end API testing for U.S. Department of Veterans Affairs (VA) services by analyzing Swagger / OpenAPI specifications; built automated Postman and Newman test collections to validate 40+ endpoints covering benefits, records, and service requests.
 * **Swagger Spec Compliance & Assertions:** Enforced strict Swagger schema compliance by scripting automated assertions validating HTTP status codes (200, 201, 400, 401, 403, 404), response times, and negative edge-case handling for malformed payloads.
-* **USPS Package Tracking QA & Automation:** Tested mission-critical United States Postal Service (USPS) mail and parcel tracking flows; automated core dispatch, transit, and delivery status transitions using Playwright (TypeScript) with the Page Object Model (POM).
-* **Oracle SQL Database Integrity:** Authored complex Oracle SQL validation queries against USPS transactional databases, asserting table relationships and verifying foreign key integrity to guarantee zero orphaned shipment records.
+* **Postal Service Package Tracking QA & Automation:** Tested mission-critical Postal Service mail and parcel tracking flows; automated core dispatch, transit, and delivery status transitions using Playwright (TypeScript) with the Page Object Model (POM).
+* **Oracle SQL Database Integrity:** Authored complex Oracle SQL validation queries against Postal Service transactional databases, asserting table relationships and verifying foreign key integrity to guarantee zero orphaned shipment records.
 * **Jenkins CI & Unix Log Diagnostics:** Triggered automated test jobs within Jenkins CI/CD pipelines and inspected Unix/Linux server logs to diagnose environmental failures and verify build stability.
 
 ### **Quality Assurance Intern** — *Skybase Innovation*  
@@ -44,7 +44,7 @@ Results-oriented Quality Assurance Engineer with deep hands-on expertise spannin
 * **Automated Test Coverage:** Constructed reusable Postman collections with dynamic environment variables and automated Bearer token auth, executing continuous API regression runs against Swagger specs with 100% pass rates on core flows.
 * **Negative & Edge Testing:** Authored extensive test scenarios verifying edge cases such as missing parameters, expired tokens, and role-based access restrictions.
 
-### **USPS Mail & Parcel Tracking Verification** | *Playwright (TypeScript) · Oracle SQL · Jenkins CI · Unix*
+### **Postal Service Mail & Parcel Tracking Verification** | *Playwright (TypeScript) · Oracle SQL · Jenkins CI · Unix*
 * **Multi-Tier QA Verification:** Combined frontend UI automation in Playwright with backend Oracle SQL checks, guaranteeing that customer-facing parcel statuses strictly synced with backend shipment event databases.
 
 ### **NRCS Blood Bank Management System** | *Manual QA · Postman API · Playwright · Healthcare SLA*
